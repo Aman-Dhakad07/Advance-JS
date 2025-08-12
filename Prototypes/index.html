@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    HELLO WORLD! 
+</body>
+
+<script>  
+
+    let myHeros  = ["thor","spiderman"]
+
+    let heroPower = {
+        thor:"hammer",
+        spiderman:"sling",
+        
+        getSpiderPower:function(){
+            console.log(`Spidy power is ${this.spiderman}`);
+        }
+    
+    }
+    Object.prototype.hitesh = function(){
+        console.log(`hitesh is present in all objects`)
+    }
+    
+
+    heroPower.hitesh()
+</script>
+</html>
